@@ -32,8 +32,8 @@ npx vitest run tests/shipping.test.js
 
 | 設定檔 | 用途 |
 |--------|------|
-| `vitest.config.js` | 8 個既有測試檔；排除 `tests/integration/` 與 `tests/e2e/` |
-| `vitest.integration.config.js` | 只執行 `tests/integration/` |
+| `vitest.config.mjs` | 8 個既有測試檔；排除 `tests/integration/` 與 `tests/e2e/` |
+| `vitest.integration.config.mjs` | 只執行 `tests/integration/` |
 | `playwright.config.js` | E2E；測試已啟動的網站，不設定 `webServer`，不自動重試 |
 
 ### 資料庫隔離
@@ -181,7 +181,7 @@ describe('Your Feature', () => {
 
 ### 2. 登記測試檔案
 
-將新檔案加入 `vitest.config.js` 的 `sequence.files` 陣列。`tests/integration/` 下的測試不需登記。
+將新檔案加入 `vitest.config.mjs` 的 `sequence.files` 陣列。`tests/integration/` 下的測試不需登記。
 
 ### 3. 測試模式
 

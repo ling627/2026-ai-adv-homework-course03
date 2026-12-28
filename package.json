@@ -10,7 +10,7 @@
     "openapi": "node generate-openapi.js",
     "test": "vitest run",
     "test:unit": "vitest run",
-    "test:integration": "vitest run --config vitest.integration.config.js",
+    "test:integration": "vitest run --config vitest.integration.config.mjs",
     "test:e2e": "playwright test",
     "postman": "npm run openapi && node scripts/generate-postman.js"
   },

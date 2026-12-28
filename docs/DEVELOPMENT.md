@@ -37,7 +37,7 @@ module.exports = db;
 ```
 
 注意事項：
-- `vitest.config.js` 使用 ESM（`import`），因為 Vitest 要求
+- `vitest.config.mjs` 與 `vitest.integration.config.mjs` 使用 ESM（`import`），副檔名須為 `.mjs`，否則 Vite 會顯示 CJS 棄用警告
 - 測試檔案（`tests/*.test.js`）使用 CommonJS
 - 前端 JS（`public/js/`）在瀏覽器中以 `<script>` 載入，使用全域變數模式
 
@@ -95,7 +95,7 @@ router.get('/profile', authMiddleware, (req, res) => { ... });
 ```
 
 6. **撰寫測試**：在 `tests/` 下新增對應測試檔案
-7. **更新 vitest.config.js**：在 `sequence.files` 中加入新測試檔案（注意順序依賴）
+7. **更新 vitest.config.mjs**：在 `sequence.files` 中加入新測試檔案（注意順序依賴）
 
 ## 新增 Middleware 步驟
 
