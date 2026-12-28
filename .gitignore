@@ -2,7 +2,7 @@
 node_modules/
 
 # Build output
-backend-project/public/css/output.css
+public/css/output.css
 
 
 # SQLite database files
@@ -49,6 +49,26 @@ blob-report/
 *.tmp
 *.swp
 
+# Claude Code 個人設定
 .claude/*.local.json
-public/css/output.css
+CLAUDE.local.md
+
+# 私密金鑰與憑證
+*.pem
+*.key
+
+# Playwright 登入狀態（含 cookie 與 token）
+playwright/.auth/
+
+# Vite 執行時產生的暫存設定檔
+*.timestamp-*.mjs
+
+# Windows 與編輯器暫存
+*:Zone.Identifier
+desktop.ini
+*.swo
+*~
+*.bak
+
+# 個人筆記
 qa.md
