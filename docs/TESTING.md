@@ -59,6 +59,14 @@ npx vitest run tests/shipping.test.js
 - 網域不是綠界測試環境時會中止，避免在正式環境付款。
 - 失敗截圖存於 `test-results/`（已列入 `.gitignore`）。
 
+## GitHub Actions
+
+`.github/workflows/test.yml` 在每次 push 與 pull request 時，以 Node.js 25 依序執行 `npm ci`、`npm run test:unit`、`npm run test:integration`。
+
+- 測試所需的環境變數都在 Vitest 設定檔中，不需設定 GitHub Secrets。
+- 不執行 E2E Test，也不啟動網站。
+- Unit Test 失敗時，不會繼續執行 Integration Test。
+
 ## Postman Collection
 
 `npm run postman` 執行 `scripts/generate-postman.js`，產生 `postman_collection.json`（請勿手動編輯）。

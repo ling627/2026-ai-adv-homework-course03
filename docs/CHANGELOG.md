@@ -5,6 +5,7 @@
 ## [Unreleased]
 
 ### Added
+- 新增 GitHub Actions（`.github/workflows/test.yml`）：push 與 pull request 時自動執行 Unit Test 與 Integration Test
 - 新增訂單流程 Integration Test（`npm run test:integration`）：驗證寫入、運費、庫存與交易失敗還原
 - 新增 Playwright E2E Test（`npm run test:e2e`）：從登入、下單到綠界測試環境付款
 - 新增 Postman Collection 產生器（`npm run postman`），輸出 `postman_collection.json`
